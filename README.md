@@ -1,0 +1,109 @@
+# مكتبة oslo_rootwrap للغة APL
+
+مكتبة oslo_rootwrap للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `oslo_rootwrap`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل oslo_rootwrap
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد oslo_rootwrap
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `oslo_rootwrap`، فلازم تكون متسطبة:
+
+```
+pip install oslo.rootwrap
+```
+
+## الكلمات اللي بتضيفها
+
+**79 عنصراً عربياً** (الدوال: 73، الثوابت: 6).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `وسلو_روتوراب_جسونربك_جسون_كلينت` | `oslo_rootwrap.jsonrpc.JsonClient` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون` | `oslo_rootwrap.jsonrpc.JsonConnection` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_أغلق` | `oslo_rootwrap.jsonrpc.JsonConnection.close` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_دومبس` | `oslo_rootwrap.jsonrpc.JsonConnection.dumps` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_ريكف` | `oslo_rootwrap.jsonrpc.JsonConnection.recv` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_ريكف_بايتات` | `oslo_rootwrap.jsonrpc.JsonConnection.recv_bytes` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_ريكفال` | `oslo_rootwrap.jsonrpc.JsonConnection.recvall` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_سيند` | `oslo_rootwrap.jsonrpc.JsonConnection.send` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_سيند_بايتات` | `oslo_rootwrap.jsonrpc.JsonConnection.send_bytes` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_لودس` | `oslo_rootwrap.jsonrpc.JsonConnection.loads` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_كونيكتيون_هالف_أغلق` | `oslo_rootwrap.jsonrpc.JsonConnection.half_close` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_ليستينير` | `oslo_rootwrap.jsonrpc.JsonListener` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_ليستينير_أغلق` | `oslo_rootwrap.jsonrpc.JsonListener.close` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_ليستينير_اكسيبت` | `oslo_rootwrap.jsonrpc.JsonListener.accept` | دالة |
+| `وسلو_روتوراب_جسونربك_جسون_ليستينير_جلب_اكسيبتيد` | `oslo_rootwrap.jsonrpc.JsonListener.get_accepted` | دالة |
+| `وسلو_روتوراب_جسونربك_ربك_JSON_ينكودير` | `oslo_rootwrap.jsonrpc.RpcJSONEncoder` | دالة |
+| `وسلو_روتوراب_جسونربك_ربك_JSON_ينكودير_افتراضي` | `oslo_rootwrap.jsonrpc.RpcJSONEncoder.default` | دالة |
+| `وسلو_روتوراب_جسونربك_ربك_وبجيكت_هوك` | `oslo_rootwrap.jsonrpc.rpc_object_hook` | دالة |
+| `وسلو_روتوراب_جسونربك_سيلينت_اكسيبتير` | `oslo_rootwrap.jsonrpc.silent_accepter` | دالة |
+| `وسلو_روتوراب_دايمون_جلب_ماناجير_كلاس` | `oslo_rootwrap.daemon.get_manager_class` | دالة |
+| `وسلو_روتوراب_دايمون_دايمون_إيقاف` | `oslo_rootwrap.daemon.daemon_stop` | دالة |
+| `وسلو_روتوراب_دايمون_دايمون_بدء` | `oslo_rootwrap.daemon.daemon_start` | دالة |
+| `وسلو_روتوراب_دايمون_روتوراب_كلاس` | `oslo_rootwrap.daemon.RootwrapClass` | دالة |
+| `وسلو_روتوراب_دايمون_روتوراب_كلاس_بريبار_تيمير` | `oslo_rootwrap.daemon.RootwrapClass.prepare_timer` | دالة |
+| `وسلو_روتوراب_دايمون_روتوراب_كلاس_ريسيت_تيمير` | `oslo_rootwrap.daemon.RootwrapClass.reset_timer` | دالة |
+| `وسلو_روتوراب_دايمون_روتوراب_كلاس_شغّل_واحد_كوماند` | `oslo_rootwrap.daemon.RootwrapClass.run_one_command` | دالة |
+| `وسلو_روتوراب_دايمون_روتوراب_كلاس_شوتدون` | `oslo_rootwrap.daemon.RootwrapClass.shutdown` | دالة |
+| `وسلو_روتوراب_دايمون_روتوراب_كلاس_كانسيل_تيمير` | `oslo_rootwrap.daemon.RootwrapClass.cancel_timer` | دالة |
+| `وسلو_روتوراب_دايمون_روتوراب_كلاس_هاندل_مهلة` | `oslo_rootwrap.daemon.RootwrapClass.handle_timeout` | دالة |
+| `وسلو_روتوراب_غلاف_بدء_سوبروسيس` | `oslo_rootwrap.wrapper.start_subprocess` | دالة |
+| `وسلو_روتوراب_غلاف_بويلد_صفّي` | `oslo_rootwrap.wrapper.build_filter` | دالة |
+| `وسلو_روتوراب_غلاف_حمّل_فيلتيرس` | `oslo_rootwrap.wrapper.load_filters` | دالة |
+| `وسلو_روتوراب_غلاف_روتوراب_إعداد` | `oslo_rootwrap.wrapper.RootwrapConfig` | دالة |
+| `وسلو_روتوراب_غلاف_سيتوب_سيسلوج` | `oslo_rootwrap.wrapper.setup_syslog` | دالة |
+| `وسلو_روتوراب_غلاف_صفّي_طابق_نوت_يكسيكوتابل` | `oslo_rootwrap.wrapper.FilterMatchNotExecutable` | دالة |
+| `وسلو_روتوراب_غلاف_طابق_صفّي` | `oslo_rootwrap.wrapper.match_filter` | دالة |
+| `وسلو_روتوراب_غلاف_نو_صفّي_ماتشيد` | `oslo_rootwrap.wrapper.NoFilterMatched` | دالة |
+| `وسلو_روتوراب_فيلتيرس_اقرأ_ملف_صفّي` | `oslo_rootwrap.filters.ReadFileFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_اقرأ_ملف_صفّي_طابق` | `oslo_rootwrap.filters.ReadFileFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_تشينينج_ريج_يكسب_صفّي` | `oslo_rootwrap.filters.ChainingRegExpFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_تشينينج_ريج_يكسب_صفّي_طابق` | `oslo_rootwrap.filters.ChainingRegExpFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_تشينينج_ريج_يكسب_صفّي_يكسيك_ارجس` | `oslo_rootwrap.filters.ChainingRegExpFilter.exec_args` | دالة |
+| `وسلو_روتوراب_فيلتيرس_تشينينج_صفّي` | `oslo_rootwrap.filters.ChainingFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_تشينينج_صفّي_يكسيك_ارجس` | `oslo_rootwrap.filters.ChainingFilter.exec_args` | دالة |
+| `وسلو_روتوراب_فيلتيرس_ريج_يكسب_صفّي` | `oslo_rootwrap.filters.RegExpFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_ريج_يكسب_صفّي_طابق` | `oslo_rootwrap.filters.RegExpFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_ريلباث` | `oslo_rootwrap.filters.realpath` | دالة |
+| `وسلو_روتوراب_فيلتيرس_كوماند_صفّي` | `oslo_rootwrap.filters.CommandFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_كوماند_صفّي_بريكسيك` | `oslo_rootwrap.filters.CommandFilter.preexec` | دالة |
+| `وسلو_روتوراب_فيلتيرس_كوماند_صفّي_جلب_كوماند` | `oslo_rootwrap.filters.CommandFilter.get_command` | دالة |
+| `وسلو_روتوراب_فيلتيرس_كوماند_صفّي_جلب_يكسيك` | `oslo_rootwrap.filters.CommandFilter.get_exec` | دالة |
+| `وسلو_روتوراب_فيلتيرس_كوماند_صفّي_جلب_ينفيرونمينت` | `oslo_rootwrap.filters.CommandFilter.get_environment` | دالة |
+| `وسلو_روتوراب_فيلتيرس_كوماند_صفّي_طابق` | `oslo_rootwrap.filters.CommandFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_كيل_صفّي` | `oslo_rootwrap.filters.KillFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_كيل_صفّي_طابق` | `oslo_rootwrap.filters.KillFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_مسار_صفّي` | `oslo_rootwrap.filters.PathFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_مسار_صفّي_جلب_كوماند` | `oslo_rootwrap.filters.PathFilter.get_command` | دالة |
+| `وسلو_روتوراب_فيلتيرس_مسار_صفّي_طابق` | `oslo_rootwrap.filters.PathFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_يب_صفّي` | `oslo_rootwrap.filters.IpFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_يب_صفّي_طابق` | `oslo_rootwrap.filters.IpFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_يب_نيتنس_يكسيك_صفّي` | `oslo_rootwrap.filters.IpNetnsExecFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_يب_نيتنس_يكسيك_صفّي_طابق` | `oslo_rootwrap.filters.IpNetnsExecFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_يب_نيتنس_يكسيك_صفّي_يكسيك_ارجس` | `oslo_rootwrap.filters.IpNetnsExecFilter.exec_args` | دالة |
+| `وسلو_روتوراب_فيلتيرس_ينف_صفّي` | `oslo_rootwrap.filters.EnvFilter` | دالة |
+| `وسلو_روتوراب_فيلتيرس_ينف_صفّي_جلب_كوماند` | `oslo_rootwrap.filters.EnvFilter.get_command` | دالة |
+| `وسلو_روتوراب_فيلتيرس_ينف_صفّي_جلب_ينفيرونمينت` | `oslo_rootwrap.filters.EnvFilter.get_environment` | دالة |
+| `وسلو_روتوراب_فيلتيرس_ينف_صفّي_طابق` | `oslo_rootwrap.filters.EnvFilter.match` | دالة |
+| `وسلو_روتوراب_فيلتيرس_ينف_صفّي_يكسيك_ارجس` | `oslo_rootwrap.filters.EnvFilter.exec_args` | دالة |
+| `وسلو_روتوراب_كلينت_كلينت` | `oslo_rootwrap.client.Client` | دالة |
+| `وسلو_روتوراب_كلينت_كلينت_يكسيكوت` | `oslo_rootwrap.client.Client.execute` | دالة |
+| `وسلو_روتوراب_كمد_دايمون` | `oslo_rootwrap.cmd.daemon` | دالة |
+| `وسلو_روتوراب_كمد_شغّل_واحد_كوماند` | `oslo_rootwrap.cmd.run_one_command` | دالة |
+| `وسلو_روتوراب_كمد_مين` | `oslo_rootwrap.cmd.main` | دالة |
+| `وسلو_روتوراب_كلينت_شوتدون_ريتريس` | `oslo_rootwrap.client.SHUTDOWN_RETRIES` | ثابت |
+| `وسلو_روتوراب_كمد_RC_بادكونفيج` | `oslo_rootwrap.cmd.RC_BADCONFIG` | ثابت |
+| `وسلو_روتوراب_كمد_RC_نوكوماند` | `oslo_rootwrap.cmd.RC_NOCOMMAND` | ثابت |
+| `وسلو_روتوراب_كمد_RC_نويكسيكفاوند` | `oslo_rootwrap.cmd.RC_NOEXECFOUND` | ثابت |
+| `وسلو_روتوراب_كمد_RC_وناوثوريزيد` | `oslo_rootwrap.cmd.RC_UNAUTHORIZED` | ثابت |
+| `وسلو_روتوراب_كمد_سيجنال_BASE` | `oslo_rootwrap.cmd.SIGNAL_BASE` | ثابت |
